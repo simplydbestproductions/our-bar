@@ -47,8 +47,8 @@
         .container { max-width: 1100px; margin: auto; padding: 40px 20px; }
         .specials-title { text-align: center; font-size: 3rem; margin-bottom: 40px; color: var(--sign-yellow); text-shadow: 2px 2px 10px rgba(0,0,0,0.8); }
 
-        .specials-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
-        .day-card { background: var(--glass-bg); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); padding: 25px; border-radius: 15px; border: 1px solid rgba(255, 255, 255, 0.1); transition: transform 0.3s ease; }
+        .specials-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 25px; padding: 0 20px; }
+        .day-card { flex: 0 1 calc(33% - 20px); min-width: 280px; max-width: 450px; background: var(--glass-bg); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); padding: 25px; border-radius: 15px; border: 1px solid rgba(255, 255, 255, 0.1); transition: transform 0.3s ease; }
         .day-card:hover { transform: translateY(-10px); border-color: var(--sign-cyan); }
         .day-card h3 { font-size: 2rem; margin-top: 0; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 10px; color: var(--sign-green); }
         .special-item { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 8px; font-size: 1.1rem; }
